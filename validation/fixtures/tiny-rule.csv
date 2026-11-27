@@ -1,0 +1,13 @@
+alert_id,rule_name,severity,created,closed,verdict,host,user,technique
+A-1,Rare login anomaly,Low,2026-11-01 09:00,2026-11-01 09:10,false_positive,SRV-APP-02,kayla,T1078
+A-2,Rare login anomaly,Low,2026-11-01 10:00,2026-11-01 10:12,false_positive,SRV-APP-02,kayla,T1078
+A-3,Noisy script rule,High,2026-11-01 11:00,2026-11-01 12:30,false_positive,MAC-ENG-11,tobi,T1105
+A-4,Noisy script rule,High,2026-11-01 11:05,2026-11-01 12:40,false_positive,MAC-ENG-11,tobi,T1105
+A-5,Noisy script rule,High,2026-11-01 11:10,2026-11-01 12:35,false_positive,MAC-ENG-11,tobi,T1105
+A-6,Noisy script rule,High,2026-11-01 11:20,2026-11-01 12:50,false_positive,MAC-ENG-11,tobi,T1105
+A-7,Noisy script rule,High,2026-11-01 11:30,2026-11-01 12:55,false_positive,MAC-ENG-11,tobi,T1105
+A-8,Noisy script rule,High,2026-11-01 11:40,2026-11-01 13:05,false_positive,MAC-ENG-11,tobi,T1105
+A-9,Noisy script rule,High,2026-11-01 11:50,2026-11-01 13:15,false_positive,MAC-ENG-11,tobi,T1105
+A-10,Noisy script rule,High,2026-11-01 12:00,2026-11-01 13:25,false_positive,MAC-ENG-11,tobi,T1105
+A-11,Noisy script rule,High,2026-11-01 12:10,2026-11-01 13:35,false_positive,MAC-ENG-11,tobi,T1105
+A-12,Noisy script rule,High,2026-11-01 12:20,2026-11-01 13:45,true_positive,MAC-ENG-11,tobi,T1105

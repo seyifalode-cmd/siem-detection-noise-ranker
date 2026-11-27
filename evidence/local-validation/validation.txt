@@ -1,0 +1,16 @@
+PASS  python compiles: code/analyze.py
+PASS  python compiles: code/make_alerts.py
+PASS  bash syntax: validation/check_project.sh
+PASS  generator writes 400 alerts
+PASS  generator is deterministic
+PASS  noisiest rule is the curl rule
+PASS  seeded 'Impossible travel' in top 3
+PASS  seeded 'New MFA device' in top 3
+PASS  exactly three tuning candidates
+PASS  tiny rule suppressed by default
+PASS  high-volume noisy rule flagged
+PASS  lowering the floor surfaces it
+PASS  source document matches manifest
+PASS  all local Markdown links resolve
+
+14 passed, 0 failed

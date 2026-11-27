@@ -1,0 +1,401 @@
+alert_id,rule_name,severity,created,closed,verdict,host,user,technique
+A-1000,Okta password spray from single IP,High,2026-11-10 15:31,2026-11-10 16:38,true_positive,SRV-APP-02,lena,T1110
+A-1001,Suspicious PowerShell encoded command,Low,2026-11-19 09:59,2026-11-19 11:25,true_positive,MAC-DEV-01,kayla,T1059
+A-1002,Office app spawned a shell,Medium,2026-11-07 11:00,2026-11-07 11:50,false_positive,MAC-DEV-07,deepak,T1059
+A-1003,Okta password spray from single IP,High,2026-11-15 22:20,2026-11-15 23:16,false_positive,MAC-FIN-03,marco,T1110
+A-1004,Impossible travel sign-in,Medium,2026-11-30 14:05,2026-11-30 15:11,false_positive,MAC-DEV-01,lena,T1078
+A-1005,Suspicious PowerShell encoded command,Low,2026-11-30 01:44,2026-11-30 03:37,true_positive,MAC-DEV-01,amara,T1059
+A-1006,Credential file read,Medium,2026-11-20 02:49,2026-11-20 04:04,false_positive,MAC-FIN-03,tobi,T1552
+A-1007,Suspicious PowerShell encoded command,Low,2026-11-16 00:56,2026-11-16 02:25,benign_expected,MAC-ENG-11,lena,T1059
+A-1008,New IAM user created,Medium,2026-11-13 21:26,2026-11-13 22:40,false_positive,MAC-DEV-07,tobi,T1136
+A-1009,curl downloaded and executed script,High,2026-11-14 15:57,2026-11-14 17:53,false_positive,MAC-FIN-03,marco,T1105
+A-1010,Suspicious PowerShell encoded command,Low,2026-11-11 06:50,2026-11-11 07:52,benign_expected,SRV-APP-02,amara,T1059
+A-1011,Okta password spray from single IP,High,2026-11-16 18:46,2026-11-16 20:04,false_positive,MAC-SEC-04,kayla,T1110
+A-1012,Credential file read,Medium,2026-11-27 15:55,2026-11-27 18:12,benign_expected,MAC-SEC-04,kayla,T1552
+A-1013,curl downloaded and executed script,High,2026-11-22 19:42,2026-11-22 21:39,benign_expected,MAC-FIN-03,marco,T1105
+A-1014,Office app spawned a shell,Medium,2026-11-12 06:15,2026-11-12 07:24,true_positive,MAC-DEV-07,tobi,T1059
+A-1015,Credential file read,Medium,2026-11-06 22:17,2026-11-07 00:22,true_positive,SRV-DB-01,kayla,T1552
+A-1016,Okta password spray from single IP,High,2026-11-12 16:56,2026-11-12 17:51,true_positive,MAC-DEV-07,amara,T1110
+A-1017,Impossible travel sign-in,Medium,2026-11-24 10:16,2026-11-24 11:15,false_positive,SRV-APP-02,kayla,T1078
+A-1018,New MFA device added,Low,2026-11-27 03:16,2026-11-27 05:00,false_positive,SRV-APP-02,marco,T1098.005
+A-1019,Credential file read,Medium,2026-11-08 02:55,2026-11-08 04:42,false_positive,MAC-FIN-03,kayla,T1552
+A-1020,Impossible travel sign-in,Medium,2026-11-05 02:02,2026-11-05 03:51,false_positive,SRV-APP-02,amara,T1078
+A-1021,New MFA device added,Low,2026-11-17 22:33,2026-11-18 00:23,false_positive,MAC-ENG-11,amara,T1098.005
+A-1022,New MFA device added,Low,2026-11-15 08:43,2026-11-15 10:21,false_positive,MAC-ENG-11,marco,T1098.005
+A-1023,Impossible travel sign-in,Medium,2026-11-29 11:09,2026-11-29 12:38,benign_expected,SRV-APP-02,kayla,T1078
+A-1024,Suspicious PowerShell encoded command,Low,2026-11-25 22:51,2026-11-25 23:47,true_positive,SRV-WEB-03,deepak,T1059
+A-1025,New IAM user created,Medium,2026-11-21 22:08,2026-11-21 23:04,true_positive,MAC-DEV-07,kayla,T1136
+A-1026,Office app spawned a shell,Medium,2026-11-16 02:18,2026-11-16 03:26,false_positive,MAC-DEV-07,kayla,T1059
+A-1027,Office app spawned a shell,Medium,2026-11-10 06:47,2026-11-10 08:09,false_positive,SRV-APP-02,kayla,T1059
+A-1028,Office app spawned a shell,Medium,2026-11-09 02:09,2026-11-09 03:21,false_positive,MAC-DEV-07,amara,T1059
+A-1029,Credential file read,Medium,2026-11-30 21:43,2026-11-30 23:33,true_positive,MAC-FIN-03,marco,T1552
+A-1030,Okta password spray from single IP,High,2026-11-04 12:58,2026-11-04 14:11,benign_expected,SRV-APP-02,kayla,T1110
+A-1031,New MFA device added,Low,2026-11-16 15:22,2026-11-16 16:37,true_positive,MAC-DEV-07,amara,T1098.005
+A-1032,Suspicious PowerShell encoded command,Low,2026-11-10 13:06,2026-11-10 14:10,true_positive,MAC-SEC-04,amara,T1059
+A-1033,Impossible travel sign-in,Medium,2026-11-18 11:48,2026-11-18 13:22,false_positive,SRV-APP-02,lena,T1078
+A-1034,Impossible travel sign-in,Medium,2026-11-16 06:16,2026-11-16 07:28,false_positive,MAC-DEV-07,tobi,T1078
+A-1035,Okta password spray from single IP,High,2026-11-20 19:03,2026-11-20 20:26,false_positive,MAC-FIN-03,tobi,T1110
+A-1036,curl downloaded and executed script,High,2026-11-08 05:30,2026-11-08 07:17,false_positive,MAC-ENG-11,deepak,T1105
+A-1037,New MFA device added,Low,2026-11-02 03:07,2026-11-02 04:21,false_positive,MAC-DEV-07,deepak,T1098.005
+A-1038,Suspicious PowerShell encoded command,Low,2026-11-09 06:01,2026-11-09 07:11,true_positive,MAC-FIN-03,kayla,T1059
+A-1039,Okta password spray from single IP,High,2026-11-30 16:41,2026-11-30 18:32,benign_expected,SRV-WEB-03,tobi,T1110
+A-1040,curl downloaded and executed script,High,2026-11-21 01:16,2026-11-21 02:59,false_positive,MAC-ENG-11,amara,T1105
+A-1041,Suspicious PowerShell encoded command,Low,2026-11-14 19:29,2026-11-14 20:59,false_positive,SRV-APP-02,deepak,T1059
+A-1042,New IAM user created,Medium,2026-11-27 16:29,2026-11-27 17:31,true_positive,SRV-WEB-03,deepak,T1136
+A-1043,Suspicious PowerShell encoded command,Low,2026-11-08 11:48,2026-11-08 12:36,false_positive,MAC-DEV-01,amara,T1059
+A-1044,Okta password spray from single IP,High,2026-11-09 09:32,2026-11-09 11:24,true_positive,SRV-DB-01,amara,T1110
+A-1045,Impossible travel sign-in,Medium,2026-11-20 11:51,2026-11-20 13:52,true_positive,SRV-WEB-03,tobi,T1078
+A-1046,Suspicious PowerShell encoded command,Low,2026-11-30 20:13,2026-11-30 22:32,false_positive,MAC-DEV-01,amara,T1059
+A-1047,New MFA device added,Low,2026-11-03 18:15,2026-11-03 18:44,false_positive,MAC-DEV-07,tobi,T1098.005
+A-1048,Suspicious PowerShell encoded command,Low,2026-11-27 07:38,2026-11-27 09:20,true_positive,MAC-ENG-11,deepak,T1059
+A-1049,Suspicious PowerShell encoded command,Low,2026-11-19 08:58,2026-11-19 10:16,benign_expected,MAC-DEV-01,amara,T1059
+A-1050,Impossible travel sign-in,Medium,2026-11-26 13:33,2026-11-26 15:51,false_positive,SRV-APP-02,amara,T1078
+A-1051,Okta password spray from single IP,High,2026-11-27 07:20,2026-11-27 08:39,false_positive,MAC-FIN-03,tobi,T1110
+A-1052,New IAM user created,Medium,2026-11-13 11:06,2026-11-13 11:54,true_positive,SRV-WEB-03,lena,T1136
+A-1053,Okta password spray from single IP,High,2026-11-20 20:48,2026-11-20 22:04,true_positive,MAC-DEV-01,kayla,T1110
+A-1054,curl downloaded and executed script,High,2026-11-01 04:28,2026-11-01 06:12,false_positive,MAC-ENG-11,lena,T1105
+A-1055,Okta password spray from single IP,High,2026-11-06 18:35,2026-11-06 19:25,true_positive,MAC-SEC-04,kayla,T1110
+A-1056,Suspicious PowerShell encoded command,Low,2026-11-17 03:28,2026-11-17 05:04,true_positive,MAC-SEC-04,amara,T1059
+A-1057,curl downloaded and executed script,High,2026-11-18 20:34,2026-11-18 21:49,false_positive,MAC-ENG-11,deepak,T1105
+A-1058,Credential file read,Medium,2026-11-25 03:41,2026-11-25 05:57,false_positive,MAC-DEV-01,lena,T1552
+A-1059,Impossible travel sign-in,Medium,2026-11-29 07:03,2026-11-29 08:39,false_positive,SRV-APP-02,lena,T1078
+A-1060,Office app spawned a shell,Medium,2026-11-09 10:13,2026-11-09 11:24,true_positive,MAC-DEV-07,deepak,T1059
+A-1061,Office app spawned a shell,Medium,2026-11-06 12:20,2026-11-06 13:28,false_positive,MAC-FIN-03,amara,T1059
+A-1062,Okta password spray from single IP,High,2026-11-20 05:04,2026-11-20 06:56,true_positive,MAC-ENG-11,amara,T1110
+A-1063,New MFA device added,Low,2026-11-12 08:19,2026-11-12 10:14,false_positive,MAC-DEV-01,lena,T1098.005
+A-1064,Suspicious PowerShell encoded command,Low,2026-11-13 22:22,2026-11-14 00:14,benign_expected,MAC-DEV-01,deepak,T1059
+A-1065,Credential file read,Medium,2026-11-09 23:32,2026-11-10 00:50,benign_expected,MAC-FIN-03,deepak,T1552
+A-1066,Office app spawned a shell,Medium,2026-11-11 15:48,2026-11-11 17:24,true_positive,MAC-DEV-07,deepak,T1059
+A-1067,Okta password spray from single IP,High,2026-11-02 10:07,2026-11-02 11:34,benign_expected,SRV-APP-02,kayla,T1110
+A-1068,Suspicious PowerShell encoded command,Low,2026-11-10 22:22,2026-11-11 00:03,true_positive,MAC-DEV-01,marco,T1059
+A-1069,New IAM user created,Medium,2026-11-08 02:33,2026-11-08 04:00,true_positive,MAC-DEV-07,kayla,T1136
+A-1070,curl downloaded and executed script,High,2026-11-05 16:15,2026-11-05 16:58,false_positive,MAC-ENG-11,tobi,T1105
+A-1071,Office app spawned a shell,Medium,2026-11-12 16:43,2026-11-12 18:02,false_positive,MAC-FIN-03,amara,T1059
+A-1072,curl downloaded and executed script,High,2026-11-17 07:52,2026-11-17 09:22,benign_expected,MAC-ENG-11,kayla,T1105
+A-1073,Impossible travel sign-in,Medium,2026-11-03 11:24,2026-11-03 12:24,false_positive,MAC-ENG-11,kayla,T1078
+A-1074,New MFA device added,Low,2026-11-19 04:57,2026-11-19 06:47,false_positive,SRV-DB-01,lena,T1098.005
+A-1075,Impossible travel sign-in,Medium,2026-11-10 01:48,2026-11-10 03:10,benign_expected,MAC-DEV-01,lena,T1078
+A-1076,New IAM user created,Medium,2026-11-05 14:22,2026-11-05 16:03,benign_expected,MAC-SEC-04,marco,T1136
+A-1077,Suspicious PowerShell encoded command,Low,2026-11-22 00:45,2026-11-22 01:22,false_positive,MAC-DEV-01,tobi,T1059
+A-1078,Impossible travel sign-in,Medium,2026-11-11 02:55,2026-11-11 04:13,false_positive,SRV-APP-02,kayla,T1078
+A-1079,Suspicious PowerShell encoded command,Low,2026-11-23 16:03,2026-11-23 16:43,false_positive,MAC-DEV-01,kayla,T1059
+A-1080,curl downloaded and executed script,High,2026-11-15 02:10,2026-11-15 03:03,false_positive,MAC-FIN-03,marco,T1105
+A-1081,New MFA device added,Low,2026-11-04 12:37,2026-11-04 13:50,false_positive,MAC-SEC-04,amara,T1098.005
+A-1082,Impossible travel sign-in,Medium,2026-11-09 21:48,2026-11-09 22:08,false_positive,SRV-APP-02,kayla,T1078
+A-1083,Suspicious PowerShell encoded command,Low,2026-11-09 09:49,2026-11-09 11:04,true_positive,MAC-DEV-01,marco,T1059
+A-1084,Credential file read,Medium,2026-11-04 01:17,2026-11-04 03:08,false_positive,MAC-FIN-03,deepak,T1552
+A-1085,New IAM user created,Medium,2026-11-10 02:55,2026-11-10 04:23,true_positive,MAC-SEC-04,tobi,T1136
+A-1086,curl downloaded and executed script,High,2026-11-29 02:34,2026-11-29 04:00,benign_expected,MAC-SEC-04,kayla,T1105
+A-1087,New MFA device added,Low,2026-11-10 01:38,2026-11-10 03:13,false_positive,MAC-DEV-07,kayla,T1098.005
+A-1088,Okta password spray from single IP,High,2026-11-10 09:08,2026-11-10 10:25,false_positive,MAC-DEV-07,deepak,T1110
+A-1089,New IAM user created,Medium,2026-11-11 14:21,2026-11-11 15:35,true_positive,MAC-DEV-07,lena,T1136
+A-1090,curl downloaded and executed script,High,2026-11-23 14:19,2026-11-23 16:24,false_positive,MAC-DEV-07,deepak,T1105
+A-1091,curl downloaded and executed script,High,2026-11-25 05:43,2026-11-25 06:55,true_positive,SRV-DB-01,tobi,T1105
+A-1092,New IAM user created,Medium,2026-11-12 19:29,2026-11-12 21:08,true_positive,SRV-DB-01,tobi,T1136
+A-1093,Credential file read,Medium,2026-11-03 11:24,2026-11-03 13:18,false_positive,MAC-FIN-03,amara,T1552
+A-1094,Suspicious PowerShell encoded command,Low,2026-11-12 10:47,2026-11-12 11:38,benign_expected,MAC-DEV-01,deepak,T1059
+A-1095,Suspicious PowerShell encoded command,Low,2026-11-19 21:56,2026-11-19 23:33,true_positive,MAC-DEV-07,kayla,T1059
+A-1096,Office app spawned a shell,Medium,2026-11-17 18:43,2026-11-17 20:15,false_positive,MAC-DEV-07,kayla,T1059
+A-1097,New IAM user created,Medium,2026-11-02 17:21,2026-11-02 18:07,false_positive,MAC-DEV-07,kayla,T1136
+A-1098,curl downloaded and executed script,High,2026-11-08 08:20,2026-11-08 09:43,false_positive,MAC-FIN-03,tobi,T1105
+A-1099,curl downloaded and executed script,High,2026-11-22 00:17,2026-11-22 01:36,false_positive,MAC-DEV-07,amara,T1105
+A-1100,Okta password spray from single IP,High,2026-11-11 12:53,2026-11-11 14:07,false_positive,MAC-ENG-11,deepak,T1110
+A-1101,New MFA device added,Low,2026-11-22 07:20,2026-11-22 08:50,false_positive,SRV-APP-02,kayla,T1098.005
+A-1102,Office app spawned a shell,Medium,2026-11-04 19:50,2026-11-04 21:12,false_positive,MAC-DEV-01,tobi,T1059
+A-1103,New IAM user created,Medium,2026-11-09 14:36,2026-11-09 15:40,true_positive,MAC-DEV-07,kayla,T1136
+A-1104,Okta password spray from single IP,High,2026-11-16 19:53,2026-11-16 21:15,false_positive,MAC-DEV-01,marco,T1110
+A-1105,Credential file read,Medium,2026-11-06 20:18,2026-11-06 21:37,true_positive,SRV-DB-01,lena,T1552
+A-1106,Office app spawned a shell,Medium,2026-11-21 23:17,2026-11-22 00:12,true_positive,MAC-DEV-07,tobi,T1059
+A-1107,Credential file read,Medium,2026-11-01 03:49,2026-11-01 05:36,false_positive,MAC-DEV-01,deepak,T1552
+A-1108,Credential file read,Medium,2026-11-18 15:41,2026-11-18 17:45,true_positive,SRV-APP-02,marco,T1552
+A-1109,New MFA device added,Low,2026-11-02 11:13,2026-11-02 12:51,false_positive,MAC-DEV-07,deepak,T1098.005
+A-1110,Office app spawned a shell,Medium,2026-11-07 21:16,2026-11-07 22:27,true_positive,MAC-FIN-03,amara,T1059
+A-1111,Office app spawned a shell,Medium,2026-11-15 04:35,2026-11-15 06:18,false_positive,MAC-DEV-01,amara,T1059
+A-1112,New MFA device added,Low,2026-11-21 12:21,2026-11-21 13:20,false_positive,MAC-DEV-07,deepak,T1098.005
+A-1113,Credential file read,Medium,2026-11-23 10:19,2026-11-23 11:52,true_positive,MAC-FIN-03,lena,T1552
+A-1114,Suspicious PowerShell encoded command,Low,2026-11-25 07:50,2026-11-25 09:47,true_positive,SRV-WEB-03,kayla,T1059
+A-1115,Office app spawned a shell,Medium,2026-11-12 22:21,2026-11-12 23:37,true_positive,MAC-FIN-03,kayla,T1059
+A-1116,Credential file read,Medium,2026-11-24 11:43,2026-11-24 13:21,false_positive,MAC-FIN-03,marco,T1552
+A-1117,Impossible travel sign-in,Medium,2026-11-16 19:01,2026-11-16 20:13,false_positive,MAC-FIN-03,kayla,T1078
+A-1118,New IAM user created,Medium,2026-11-07 21:03,2026-11-07 21:58,false_positive,MAC-FIN-03,lena,T1136
+A-1119,Okta password spray from single IP,High,2026-11-23 22:12,2026-11-23 23:19,false_positive,SRV-WEB-03,deepak,T1110
+A-1120,curl downloaded and executed script,High,2026-11-22 14:07,2026-11-22 15:35,false_positive,MAC-DEV-07,kayla,T1105
+A-1121,New IAM user created,Medium,2026-11-14 14:21,2026-11-14 16:08,true_positive,MAC-DEV-01,marco,T1136
+A-1122,New MFA device added,Low,2026-11-30 17:03,2026-11-30 18:30,false_positive,MAC-DEV-07,lena,T1098.005
+A-1123,New IAM user created,Medium,2026-11-20 12:06,2026-11-20 13:42,true_positive,MAC-DEV-07,deepak,T1136
+A-1124,Office app spawned a shell,Medium,2026-11-10 16:35,2026-11-10 17:48,false_positive,MAC-DEV-07,lena,T1059
+A-1125,Okta password spray from single IP,High,2026-11-09 06:15,2026-11-09 07:14,true_positive,MAC-DEV-01,deepak,T1110
+A-1126,Credential file read,Medium,2026-11-15 07:32,2026-11-15 09:46,true_positive,MAC-FIN-03,marco,T1552
+A-1127,curl downloaded and executed script,High,2026-11-01 15:33,2026-11-01 16:54,false_positive,MAC-SEC-04,marco,T1105
+A-1128,New MFA device added,Low,2026-11-22 12:34,2026-11-22 14:28,false_positive,MAC-DEV-01,amara,T1098.005
+A-1129,Okta password spray from single IP,High,2026-11-17 04:25,2026-11-17 06:30,true_positive,MAC-SEC-04,kayla,T1110
+A-1130,curl downloaded and executed script,High,2026-11-09 00:28,2026-11-09 01:46,false_positive,MAC-ENG-11,marco,T1105
+A-1131,curl downloaded and executed script,High,2026-11-19 06:25,2026-11-19 08:45,false_positive,SRV-APP-02,marco,T1105
+A-1132,Credential file read,Medium,2026-11-08 16:18,2026-11-08 17:36,false_positive,MAC-DEV-07,kayla,T1552
+A-1133,Impossible travel sign-in,Medium,2026-11-10 21:58,2026-11-10 23:24,false_positive,SRV-APP-02,kayla,T1078
+A-1134,curl downloaded and executed script,High,2026-11-14 15:25,2026-11-14 17:06,false_positive,SRV-APP-02,lena,T1105
+A-1135,Suspicious PowerShell encoded command,Low,2026-11-22 07:08,2026-11-22 08:29,true_positive,MAC-FIN-03,marco,T1059
+A-1136,New IAM user created,Medium,2026-11-18 21:23,2026-11-18 23:10,true_positive,MAC-DEV-07,tobi,T1136
+A-1137,Impossible travel sign-in,Medium,2026-11-28 06:01,2026-11-28 07:32,false_positive,MAC-DEV-07,amara,T1078
+A-1138,Office app spawned a shell,Medium,2026-11-22 13:08,2026-11-22 14:33,true_positive,MAC-DEV-07,amara,T1059
+A-1139,Credential file read,Medium,2026-11-14 16:56,2026-11-14 18:15,true_positive,MAC-DEV-01,tobi,T1552
+A-1140,Suspicious PowerShell encoded command,Low,2026-11-20 09:25,2026-11-20 10:41,true_positive,MAC-FIN-03,kayla,T1059
+A-1141,Office app spawned a shell,Medium,2026-11-02 14:04,2026-11-02 15:39,true_positive,SRV-WEB-03,kayla,T1059
+A-1142,Suspicious PowerShell encoded command,Low,2026-11-20 12:01,2026-11-20 14:00,true_positive,MAC-ENG-11,marco,T1059
+A-1143,Credential file read,Medium,2026-11-25 09:07,2026-11-25 10:24,false_positive,MAC-DEV-07,deepak,T1552
+A-1144,Okta password spray from single IP,High,2026-11-20 06:51,2026-11-20 08:14,true_positive,MAC-ENG-11,marco,T1110
+A-1145,Suspicious PowerShell encoded command,Low,2026-11-03 06:17,2026-11-03 07:41,benign_expected,MAC-DEV-01,deepak,T1059
+A-1146,Suspicious PowerShell encoded command,Low,2026-11-09 18:03,2026-11-09 19:48,benign_expected,MAC-DEV-01,amara,T1059
+A-1147,Office app spawned a shell,Medium,2026-11-24 02:08,2026-11-24 02:57,true_positive,MAC-DEV-07,deepak,T1059
+A-1148,Impossible travel sign-in,Medium,2026-11-24 00:11,2026-11-24 01:59,false_positive,SRV-WEB-03,kayla,T1078
+A-1149,New IAM user created,Medium,2026-11-03 07:42,2026-11-03 09:58,false_positive,MAC-DEV-07,amara,T1136
+A-1150,Okta password spray from single IP,High,2026-11-22 00:38,2026-11-22 01:42,true_positive,MAC-FIN-03,amara,T1110
+A-1151,Suspicious PowerShell encoded command,Low,2026-11-25 17:48,2026-11-25 18:56,false_positive,MAC-SEC-04,marco,T1059
+A-1152,Office app spawned a shell,Medium,2026-11-16 23:53,2026-11-17 01:13,benign_expected,MAC-DEV-07,kayla,T1059
+A-1153,Okta password spray from single IP,High,2026-11-11 21:14,2026-11-11 22:08,benign_expected,MAC-SEC-04,lena,T1110
+A-1154,New MFA device added,Low,2026-11-20 10:51,2026-11-20 12:30,false_positive,MAC-DEV-07,amara,T1098.005
+A-1155,Office app spawned a shell,Medium,2026-11-19 23:30,2026-11-20 00:52,false_positive,MAC-DEV-01,kayla,T1059
+A-1156,Credential file read,Medium,2026-11-02 03:33,2026-11-02 05:56,false_positive,MAC-FIN-03,tobi,T1552
+A-1157,New MFA device added,Low,2026-11-23 06:47,2026-11-23 08:22,false_positive,MAC-DEV-07,lena,T1098.005
+A-1158,New IAM user created,Medium,2026-11-24 12:56,2026-11-24 14:01,true_positive,SRV-APP-02,kayla,T1136
+A-1159,New IAM user created,Medium,2026-11-21 20:33,2026-11-21 21:14,true_positive,SRV-WEB-03,lena,T1136
+A-1160,Credential file read,Medium,2026-11-22 12:35,2026-11-22 14:14,false_positive,MAC-FIN-03,lena,T1552
+A-1161,Impossible travel sign-in,Medium,2026-11-24 08:18,2026-11-24 10:19,false_positive,MAC-SEC-04,marco,T1078
+A-1162,New IAM user created,Medium,2026-11-02 06:20,2026-11-02 07:44,true_positive,MAC-SEC-04,marco,T1136
+A-1163,Okta password spray from single IP,High,2026-11-19 10:03,2026-11-19 11:43,benign_expected,MAC-SEC-04,lena,T1110
+A-1164,curl downloaded and executed script,High,2026-11-11 21:28,2026-11-11 23:01,false_positive,MAC-SEC-04,tobi,T1105
+A-1165,Office app spawned a shell,Medium,2026-11-29 17:56,2026-11-29 18:43,false_positive,MAC-ENG-11,deepak,T1059
+A-1166,Suspicious PowerShell encoded command,Low,2026-11-23 00:50,2026-11-23 01:33,benign_expected,MAC-DEV-01,marco,T1059
+A-1167,Suspicious PowerShell encoded command,Low,2026-11-26 05:26,2026-11-26 06:41,true_positive,SRV-DB-01,lena,T1059
+A-1168,Suspicious PowerShell encoded command,Low,2026-11-28 16:50,2026-11-28 18:29,false_positive,MAC-ENG-11,lena,T1059
+A-1169,curl downloaded and executed script,High,2026-11-17 16:32,2026-11-17 18:06,false_positive,MAC-FIN-03,tobi,T1105
+A-1170,Okta password spray from single IP,High,2026-11-01 01:25,2026-11-01 02:32,true_positive,MAC-ENG-11,kayla,T1110
+A-1171,Office app spawned a shell,Medium,2026-11-02 02:29,2026-11-02 03:50,false_positive,MAC-DEV-01,deepak,T1059
+A-1172,Credential file read,Medium,2026-11-04 16:53,2026-11-04 18:12,false_positive,MAC-ENG-11,amara,T1552
+A-1173,Okta password spray from single IP,High,2026-11-27 17:37,2026-11-27 19:02,true_positive,MAC-DEV-01,tobi,T1110
+A-1174,Okta password spray from single IP,High,2026-11-15 05:53,2026-11-15 07:15,true_positive,MAC-DEV-07,deepak,T1110
+A-1175,New MFA device added,Low,2026-11-03 05:29,2026-11-03 07:23,true_positive,MAC-DEV-07,deepak,T1098.005
+A-1176,Office app spawned a shell,Medium,2026-11-20 03:21,2026-11-20 04:31,true_positive,MAC-DEV-07,deepak,T1059
+A-1177,Credential file read,Medium,2026-11-07 04:45,2026-11-07 06:26,false_positive,MAC-SEC-04,kayla,T1552
+A-1178,Suspicious PowerShell encoded command,Low,2026-11-30 14:44,2026-11-30 16:04,true_positive,MAC-DEV-01,amara,T1059
+A-1179,curl downloaded and executed script,High,2026-11-16 14:14,2026-11-16 15:57,false_positive,MAC-DEV-01,marco,T1105
+A-1180,Impossible travel sign-in,Medium,2026-11-05 18:26,2026-11-05 19:56,false_positive,SRV-APP-02,amara,T1078
+A-1181,New IAM user created,Medium,2026-11-14 03:08,2026-11-14 04:47,benign_expected,SRV-DB-01,tobi,T1136
+A-1182,curl downloaded and executed script,High,2026-11-10 01:42,2026-11-10 03:12,false_positive,MAC-DEV-07,deepak,T1105
+A-1183,Suspicious PowerShell encoded command,Low,2026-11-18 14:51,2026-11-18 15:23,true_positive,SRV-APP-02,deepak,T1059
+A-1184,Okta password spray from single IP,High,2026-11-26 13:02,2026-11-26 14:27,false_positive,MAC-SEC-04,amara,T1110
+A-1185,Credential file read,Medium,2026-11-22 12:52,2026-11-22 14:35,true_positive,MAC-FIN-03,kayla,T1552
+A-1186,Suspicious PowerShell encoded command,Low,2026-11-01 10:11,2026-11-01 11:56,true_positive,MAC-ENG-11,kayla,T1059
+A-1187,Okta password spray from single IP,High,2026-11-18 11:15,2026-11-18 12:51,benign_expected,SRV-APP-02,kayla,T1110
+A-1188,Suspicious PowerShell encoded command,Low,2026-11-14 12:12,2026-11-14 13:57,true_positive,MAC-DEV-01,marco,T1059
+A-1189,Credential file read,Medium,2026-11-13 06:39,2026-11-13 08:14,true_positive,MAC-FIN-03,amara,T1552
+A-1190,New MFA device added,Low,2026-11-01 01:54,2026-11-01 03:14,false_positive,MAC-DEV-07,tobi,T1098.005
+A-1191,Credential file read,Medium,2026-11-02 16:13,2026-11-02 17:28,false_positive,MAC-FIN-03,deepak,T1552
+A-1192,Office app spawned a shell,Medium,2026-11-20 16:20,2026-11-20 17:34,true_positive,MAC-DEV-07,marco,T1059
+A-1193,Office app spawned a shell,Medium,2026-11-23 13:30,2026-11-23 14:50,false_positive,SRV-APP-02,deepak,T1059
+A-1194,Credential file read,Medium,2026-11-23 23:00,2026-11-24 00:43,true_positive,MAC-FIN-03,tobi,T1552
+A-1195,Impossible travel sign-in,Medium,2026-11-17 15:43,2026-11-17 17:42,false_positive,SRV-APP-02,kayla,T1078
+A-1196,Suspicious PowerShell encoded command,Low,2026-11-26 16:40,2026-11-26 18:29,true_positive,SRV-WEB-03,tobi,T1059
+A-1197,Office app spawned a shell,Medium,2026-11-02 16:26,2026-11-02 17:38,false_positive,MAC-DEV-07,deepak,T1059
+A-1198,Office app spawned a shell,Medium,2026-11-03 22:42,2026-11-03 23:45,true_positive,SRV-APP-02,deepak,T1059
+A-1199,curl downloaded and executed script,High,2026-11-05 17:05,2026-11-05 18:20,false_positive,MAC-ENG-11,tobi,T1105
+A-1200,curl downloaded and executed script,High,2026-11-21 10:14,2026-11-21 11:38,false_positive,MAC-ENG-11,deepak,T1105
+A-1201,Suspicious PowerShell encoded command,Low,2026-11-29 22:49,2026-11-30 00:19,benign_expected,MAC-DEV-01,marco,T1059
+A-1202,New MFA device added,Low,2026-11-21 06:59,2026-11-21 08:11,false_positive,MAC-ENG-11,tobi,T1098.005
+A-1203,Impossible travel sign-in,Medium,2026-11-08 08:21,2026-11-08 09:32,false_positive,SRV-APP-02,deepak,T1078
+A-1204,Suspicious PowerShell encoded command,Low,2026-11-28 03:19,2026-11-28 04:31,false_positive,MAC-ENG-11,tobi,T1059
+A-1205,curl downloaded and executed script,High,2026-11-28 08:09,2026-11-28 09:50,false_positive,MAC-ENG-11,kayla,T1105
+A-1206,curl downloaded and executed script,High,2026-11-22 09:27,2026-11-22 11:13,false_positive,SRV-DB-01,kayla,T1105
+A-1207,Okta password spray from single IP,High,2026-11-04 00:01,2026-11-04 01:37,false_positive,SRV-WEB-03,marco,T1110
+A-1208,Office app spawned a shell,Medium,2026-11-15 23:37,2026-11-16 01:04,true_positive,MAC-DEV-01,kayla,T1059
+A-1209,Impossible travel sign-in,Medium,2026-11-12 06:30,2026-11-12 07:37,false_positive,MAC-FIN-03,lena,T1078
+A-1210,curl downloaded and executed script,High,2026-11-21 18:46,2026-11-21 21:02,false_positive,SRV-WEB-03,lena,T1105
+A-1211,Credential file read,Medium,2026-11-11 02:05,2026-11-11 03:16,false_positive,MAC-FIN-03,lena,T1552
+A-1212,Okta password spray from single IP,High,2026-11-27 03:33,2026-11-27 04:59,true_positive,MAC-DEV-07,deepak,T1110
+A-1213,curl downloaded and executed script,High,2026-11-14 13:35,2026-11-14 16:05,false_positive,MAC-FIN-03,lena,T1105
+A-1214,New MFA device added,Low,2026-11-18 10:09,2026-11-18 12:08,false_positive,MAC-DEV-07,lena,T1098.005
+A-1215,Credential file read,Medium,2026-11-11 02:33,2026-11-11 04:24,true_positive,SRV-DB-01,tobi,T1552
+A-1216,New MFA device added,Low,2026-11-26 07:09,2026-11-26 08:50,false_positive,MAC-DEV-07,tobi,T1098.005
+A-1217,New IAM user created,Medium,2026-11-16 16:44,2026-11-16 17:59,true_positive,MAC-DEV-07,tobi,T1136
+A-1218,Suspicious PowerShell encoded command,Low,2026-11-09 23:34,2026-11-10 00:50,true_positive,MAC-DEV-01,deepak,T1059
+A-1219,Credential file read,Medium,2026-11-07 03:10,2026-11-07 04:34,false_positive,MAC-FIN-03,tobi,T1552
+A-1220,New IAM user created,Medium,2026-11-26 17:38,2026-11-26 19:26,benign_expected,SRV-DB-01,tobi,T1136
+A-1221,Okta password spray from single IP,High,2026-11-22 08:48,2026-11-22 10:41,true_positive,SRV-DB-01,marco,T1110
+A-1222,curl downloaded and executed script,High,2026-11-17 13:09,2026-11-17 14:50,false_positive,SRV-APP-02,tobi,T1105
+A-1223,Credential file read,Medium,2026-11-11 01:31,2026-11-11 02:50,false_positive,MAC-FIN-03,amara,T1552
+A-1224,Suspicious PowerShell encoded command,Low,2026-11-26 19:52,2026-11-26 20:42,false_positive,MAC-FIN-03,lena,T1059
+A-1225,curl downloaded and executed script,High,2026-11-26 00:59,2026-11-26 02:53,benign_expected,MAC-ENG-11,deepak,T1105
+A-1226,Office app spawned a shell,Medium,2026-11-28 07:53,2026-11-28 09:35,true_positive,MAC-FIN-03,lena,T1059
+A-1227,Credential file read,Medium,2026-11-08 05:54,2026-11-08 08:04,true_positive,MAC-FIN-03,lena,T1552
+A-1228,Impossible travel sign-in,Medium,2026-11-14 20:18,2026-11-14 22:12,false_positive,MAC-ENG-11,lena,T1078
+A-1229,Okta password spray from single IP,High,2026-11-18 16:10,2026-11-18 17:45,true_positive,MAC-ENG-11,deepak,T1110
+A-1230,Okta password spray from single IP,High,2026-11-07 10:55,2026-11-07 12:18,benign_expected,SRV-APP-02,marco,T1110
+A-1231,Suspicious PowerShell encoded command,Low,2026-11-17 11:52,2026-11-17 13:36,benign_expected,MAC-DEV-01,kayla,T1059
+A-1232,Impossible travel sign-in,Medium,2026-11-01 16:45,2026-11-01 18:42,false_positive,SRV-DB-01,deepak,T1078
+A-1233,Suspicious PowerShell encoded command,Low,2026-11-30 23:49,2026-12-01 01:04,benign_expected,SRV-WEB-03,tobi,T1059
+A-1234,Suspicious PowerShell encoded command,Low,2026-11-16 18:24,2026-11-16 19:37,true_positive,SRV-APP-02,deepak,T1059
+A-1235,Suspicious PowerShell encoded command,Low,2026-11-13 19:09,2026-11-13 20:20,true_positive,MAC-DEV-01,deepak,T1059
+A-1236,Okta password spray from single IP,High,2026-11-29 15:42,2026-11-29 17:39,false_positive,SRV-APP-02,deepak,T1110
+A-1237,Impossible travel sign-in,Medium,2026-11-07 05:55,2026-11-07 07:41,false_positive,MAC-DEV-01,deepak,T1078
+A-1238,Office app spawned a shell,Medium,2026-11-29 05:32,2026-11-29 06:59,false_positive,SRV-WEB-03,marco,T1059
+A-1239,New IAM user created,Medium,2026-11-30 02:52,2026-11-30 04:16,true_positive,MAC-DEV-07,kayla,T1136
+A-1240,curl downloaded and executed script,High,2026-11-22 04:59,2026-11-22 06:18,false_positive,MAC-ENG-11,marco,T1105
+A-1241,New IAM user created,Medium,2026-11-09 05:21,2026-11-09 06:47,true_positive,MAC-FIN-03,deepak,T1136
+A-1242,New MFA device added,Low,2026-11-08 08:34,2026-11-08 10:27,false_positive,SRV-DB-01,tobi,T1098.005
+A-1243,New MFA device added,Low,2026-11-06 03:04,2026-11-06 04:29,false_positive,MAC-DEV-01,deepak,T1098.005
+A-1244,Credential file read,Medium,2026-11-29 11:20,2026-11-29 12:27,benign_expected,SRV-APP-02,deepak,T1552
+A-1245,Suspicious PowerShell encoded command,Low,2026-11-12 09:05,2026-11-12 10:14,false_positive,SRV-APP-02,deepak,T1059
+A-1246,Impossible travel sign-in,Medium,2026-11-21 06:57,2026-11-21 08:46,benign_expected,SRV-APP-02,amara,T1078
+A-1247,curl downloaded and executed script,High,2026-11-22 04:33,2026-11-22 06:20,false_positive,MAC-DEV-01,amara,T1105
+A-1248,Credential file read,Medium,2026-11-03 11:16,2026-11-03 13:07,false_positive,MAC-DEV-01,marco,T1552
+A-1249,Office app spawned a shell,Medium,2026-11-11 12:06,2026-11-11 13:08,false_positive,MAC-ENG-11,lena,T1059
+A-1250,New MFA device added,Low,2026-11-30 11:04,2026-11-30 12:56,benign_expected,MAC-DEV-01,kayla,T1098.005
+A-1251,Okta password spray from single IP,High,2026-11-01 06:58,2026-11-01 08:37,true_positive,SRV-DB-01,amara,T1110
+A-1252,Office app spawned a shell,Medium,2026-11-05 18:55,2026-11-05 19:54,true_positive,MAC-FIN-03,lena,T1059
+A-1253,curl downloaded and executed script,High,2026-11-04 15:58,2026-11-04 17:31,false_positive,MAC-ENG-11,tobi,T1105
+A-1254,curl downloaded and executed script,High,2026-11-22 13:50,2026-11-22 15:21,false_positive,SRV-APP-02,kayla,T1105
+A-1255,Suspicious PowerShell encoded command,Low,2026-11-09 12:42,2026-11-09 14:34,benign_expected,MAC-SEC-04,tobi,T1059
+A-1256,Okta password spray from single IP,High,2026-11-07 10:53,2026-11-07 11:54,benign_expected,SRV-APP-02,marco,T1110
+A-1257,New MFA device added,Low,2026-11-07 07:21,2026-11-07 08:43,false_positive,MAC-FIN-03,deepak,T1098.005
+A-1258,Suspicious PowerShell encoded command,Low,2026-11-26 13:57,2026-11-26 15:33,false_positive,SRV-WEB-03,amara,T1059
+A-1259,Impossible travel sign-in,Medium,2026-11-14 10:42,2026-11-14 12:04,benign_expected,SRV-WEB-03,tobi,T1078
+A-1260,Suspicious PowerShell encoded command,Low,2026-11-07 13:44,2026-11-07 14:53,true_positive,SRV-APP-02,deepak,T1059
+A-1261,Okta password spray from single IP,High,2026-11-07 18:00,2026-11-07 19:51,benign_expected,MAC-SEC-04,amara,T1110
+A-1262,curl downloaded and executed script,High,2026-11-16 11:30,2026-11-16 13:20,false_positive,SRV-DB-01,deepak,T1105
+A-1263,curl downloaded and executed script,High,2026-11-29 22:30,2026-11-29 23:48,false_positive,MAC-DEV-01,deepak,T1105
+A-1264,Okta password spray from single IP,High,2026-11-11 17:53,2026-11-11 19:25,true_positive,SRV-APP-02,amara,T1110
+A-1265,New MFA device added,Low,2026-11-27 17:21,2026-11-27 18:42,false_positive,SRV-WEB-03,lena,T1098.005
+A-1266,Suspicious PowerShell encoded command,Low,2026-11-06 19:20,2026-11-06 20:24,true_positive,MAC-ENG-11,deepak,T1059
+A-1267,Office app spawned a shell,Medium,2026-11-18 19:49,2026-11-18 21:31,true_positive,SRV-APP-02,deepak,T1059
+A-1268,Okta password spray from single IP,High,2026-11-29 20:41,2026-11-29 22:14,true_positive,SRV-APP-02,marco,T1110
+A-1269,curl downloaded and executed script,High,2026-11-28 22:43,2026-11-28 23:58,benign_expected,SRV-DB-01,amara,T1105
+A-1270,Credential file read,Medium,2026-11-07 19:15,2026-11-07 20:48,false_positive,MAC-ENG-11,lena,T1552
+A-1271,Okta password spray from single IP,High,2026-11-29 18:35,2026-11-29 19:57,true_positive,SRV-APP-02,marco,T1110
+A-1272,curl downloaded and executed script,High,2026-11-25 17:17,2026-11-25 18:56,false_positive,SRV-WEB-03,lena,T1105
+A-1273,curl downloaded and executed script,High,2026-11-08 12:10,2026-11-08 14:59,false_positive,MAC-DEV-07,deepak,T1105
+A-1274,Suspicious PowerShell encoded command,Low,2026-11-04 20:04,2026-11-04 21:26,true_positive,MAC-DEV-01,lena,T1059
+A-1275,Office app spawned a shell,Medium,2026-11-15 07:11,2026-11-15 08:43,false_positive,MAC-ENG-11,tobi,T1059
+A-1276,Impossible travel sign-in,Medium,2026-11-25 02:00,2026-11-25 03:38,false_positive,SRV-WEB-03,lena,T1078
+A-1277,Okta password spray from single IP,High,2026-11-29 02:17,2026-11-29 03:16,false_positive,SRV-APP-02,tobi,T1110
+A-1278,New MFA device added,Low,2026-11-29 06:27,2026-11-29 07:45,benign_expected,MAC-ENG-11,deepak,T1098.005
+A-1279,Okta password spray from single IP,High,2026-11-16 20:38,2026-11-16 21:55,true_positive,SRV-DB-01,tobi,T1110
+A-1280,New MFA device added,Low,2026-11-23 21:50,2026-11-23 22:40,false_positive,MAC-ENG-11,amara,T1098.005
+A-1281,Okta password spray from single IP,High,2026-11-09 17:38,2026-11-09 18:51,benign_expected,MAC-FIN-03,lena,T1110
+A-1282,curl downloaded and executed script,High,2026-11-04 20:36,2026-11-04 22:23,false_positive,MAC-ENG-11,marco,T1105
+A-1283,curl downloaded and executed script,High,2026-11-28 12:58,2026-11-28 15:05,false_positive,MAC-FIN-03,amara,T1105
+A-1284,Impossible travel sign-in,Medium,2026-11-07 19:15,2026-11-07 20:39,false_positive,SRV-APP-02,marco,T1078
+A-1285,Impossible travel sign-in,Medium,2026-11-18 08:01,2026-11-18 09:14,false_positive,MAC-SEC-04,amara,T1078
+A-1286,New MFA device added,Low,2026-11-15 09:14,2026-11-15 11:04,false_positive,MAC-DEV-07,amara,T1098.005
+A-1287,Okta password spray from single IP,High,2026-11-10 07:54,2026-11-10 09:28,true_positive,SRV-APP-02,amara,T1110
+A-1288,Okta password spray from single IP,High,2026-11-12 06:25,2026-11-12 07:45,true_positive,SRV-APP-02,tobi,T1110
+A-1289,Impossible travel sign-in,Medium,2026-11-02 19:14,2026-11-02 20:56,false_positive,SRV-WEB-03,deepak,T1078
+A-1290,Suspicious PowerShell encoded command,Low,2026-11-19 18:28,2026-11-19 19:20,false_positive,MAC-ENG-11,marco,T1059
+A-1291,New MFA device added,Low,2026-11-12 07:22,2026-11-12 08:44,false_positive,MAC-DEV-07,marco,T1098.005
+A-1292,New MFA device added,Low,2026-11-18 14:32,2026-11-18 16:04,false_positive,MAC-DEV-07,tobi,T1098.005
+A-1293,Credential file read,Medium,2026-11-02 17:38,2026-11-02 19:48,true_positive,MAC-DEV-07,kayla,T1552
+A-1294,curl downloaded and executed script,High,2026-11-17 19:19,2026-11-17 20:42,false_positive,MAC-ENG-11,lena,T1105
+A-1295,Credential file read,Medium,2026-11-14 02:26,2026-11-14 04:48,false_positive,MAC-FIN-03,marco,T1552
+A-1296,Office app spawned a shell,Medium,2026-11-13 17:10,2026-11-13 18:10,false_positive,SRV-APP-02,deepak,T1059
+A-1297,Impossible travel sign-in,Medium,2026-11-23 23:18,2026-11-24 01:06,false_positive,MAC-ENG-11,amara,T1078
+A-1298,Suspicious PowerShell encoded command,Low,2026-11-11 15:46,2026-11-11 17:31,false_positive,MAC-FIN-03,deepak,T1059
+A-1299,Okta password spray from single IP,High,2026-11-17 17:58,2026-11-17 19:42,true_positive,SRV-WEB-03,lena,T1110
+A-1300,curl downloaded and executed script,High,2026-11-26 16:26,2026-11-26 18:22,false_positive,MAC-DEV-01,amara,T1105
+A-1301,Suspicious PowerShell encoded command,Low,2026-11-04 03:15,2026-11-04 05:00,false_positive,SRV-DB-01,marco,T1059
+A-1302,New IAM user created,Medium,2026-11-15 02:01,2026-11-15 02:58,true_positive,SRV-APP-02,amara,T1136
+A-1303,Okta password spray from single IP,High,2026-11-29 20:21,2026-11-29 21:40,false_positive,SRV-APP-02,kayla,T1110
+A-1304,Office app spawned a shell,Medium,2026-11-07 00:57,2026-11-07 02:25,true_positive,MAC-SEC-04,amara,T1059
+A-1305,Okta password spray from single IP,High,2026-11-05 20:31,2026-11-05 21:50,false_positive,MAC-DEV-07,amara,T1110
+A-1306,Credential file read,Medium,2026-11-10 11:32,2026-11-10 12:38,true_positive,MAC-FIN-03,amara,T1552
+A-1307,curl downloaded and executed script,High,2026-11-27 09:24,2026-11-27 11:07,false_positive,MAC-ENG-11,amara,T1105
+A-1308,Suspicious PowerShell encoded command,Low,2026-11-26 21:29,2026-11-26 22:53,true_positive,MAC-DEV-01,marco,T1059
+A-1309,Office app spawned a shell,Medium,2026-11-10 00:21,2026-11-10 01:53,false_positive,MAC-ENG-11,tobi,T1059
+A-1310,Suspicious PowerShell encoded command,Low,2026-11-04 10:21,2026-11-04 11:35,true_positive,MAC-DEV-01,amara,T1059
+A-1311,Impossible travel sign-in,Medium,2026-11-12 04:20,2026-11-12 05:54,false_positive,MAC-ENG-11,marco,T1078
+A-1312,Credential file read,Medium,2026-11-20 09:01,2026-11-20 10:16,false_positive,SRV-APP-02,kayla,T1552
+A-1313,Office app spawned a shell,Medium,2026-11-20 07:28,2026-11-20 08:57,true_positive,MAC-DEV-07,amara,T1059
+A-1314,New IAM user created,Medium,2026-11-17 21:08,2026-11-17 23:30,true_positive,MAC-DEV-07,kayla,T1136
+A-1315,New IAM user created,Medium,2026-11-23 18:06,2026-11-23 19:22,false_positive,SRV-WEB-03,deepak,T1136
+A-1316,New MFA device added,Low,2026-11-20 11:32,2026-11-20 13:10,false_positive,SRV-WEB-03,kayla,T1098.005
+A-1317,New IAM user created,Medium,2026-11-27 23:50,2026-11-28 01:03,benign_expected,SRV-APP-02,amara,T1136
+A-1318,Suspicious PowerShell encoded command,Low,2026-11-24 01:09,2026-11-24 02:33,benign_expected,MAC-ENG-11,amara,T1059
+A-1319,Credential file read,Medium,2026-11-09 19:34,2026-11-09 21:08,benign_expected,MAC-FIN-03,deepak,T1552
+A-1320,Office app spawned a shell,Medium,2026-11-07 23:28,2026-11-08 00:36,true_positive,MAC-DEV-07,kayla,T1059
+A-1321,Impossible travel sign-in,Medium,2026-11-27 13:57,2026-11-27 15:49,false_positive,MAC-SEC-04,marco,T1078
+A-1322,New IAM user created,Medium,2026-11-12 15:28,2026-11-12 16:35,true_positive,MAC-ENG-11,lena,T1136
+A-1323,Impossible travel sign-in,Medium,2026-11-30 06:49,2026-11-30 08:35,false_positive,MAC-DEV-07,amara,T1078
+A-1324,New MFA device added,Low,2026-11-11 04:26,2026-11-11 06:11,false_positive,SRV-WEB-03,marco,T1098.005
+A-1325,Suspicious PowerShell encoded command,Low,2026-11-02 10:55,2026-11-02 12:41,true_positive,MAC-DEV-01,kayla,T1059
+A-1326,Okta password spray from single IP,High,2026-11-21 11:51,2026-11-21 12:57,false_positive,SRV-APP-02,deepak,T1110
+A-1327,New MFA device added,Low,2026-11-13 23:53,2026-11-14 00:58,false_positive,MAC-DEV-07,lena,T1098.005
+A-1328,Suspicious PowerShell encoded command,Low,2026-11-06 07:46,2026-11-06 09:19,benign_expected,MAC-DEV-07,deepak,T1059
+A-1329,Suspicious PowerShell encoded command,Low,2026-11-22 11:45,2026-11-22 13:21,true_positive,MAC-DEV-01,kayla,T1059
+A-1330,Okta password spray from single IP,High,2026-11-03 02:59,2026-11-03 04:50,benign_expected,SRV-APP-02,lena,T1110
+A-1331,Impossible travel sign-in,Medium,2026-11-11 20:26,2026-11-11 22:52,false_positive,SRV-APP-02,tobi,T1078
+A-1332,Impossible travel sign-in,Medium,2026-11-10 05:16,2026-11-10 06:53,false_positive,SRV-APP-02,deepak,T1078
+A-1333,Credential file read,Medium,2026-11-27 07:50,2026-11-27 09:37,false_positive,MAC-FIN-03,lena,T1552
+A-1334,Credential file read,Medium,2026-11-17 18:59,2026-11-17 20:15,true_positive,MAC-DEV-07,amara,T1552
+A-1335,Office app spawned a shell,Medium,2026-11-26 12:54,2026-11-26 14:23,true_positive,MAC-DEV-07,amara,T1059
+A-1336,Impossible travel sign-in,Medium,2026-11-28 21:02,2026-11-28 22:41,false_positive,SRV-DB-01,lena,T1078
+A-1337,Credential file read,Medium,2026-11-30 21:24,2026-11-30 23:11,true_positive,SRV-APP-02,deepak,T1552
+A-1338,New MFA device added,Low,2026-11-21 14:46,2026-11-21 16:28,true_positive,SRV-WEB-03,deepak,T1098.005
+A-1339,Impossible travel sign-in,Medium,2026-11-15 00:10,2026-11-15 01:51,false_positive,MAC-DEV-07,amara,T1078
+A-1340,Office app spawned a shell,Medium,2026-11-28 02:31,2026-11-28 03:18,false_positive,MAC-SEC-04,kayla,T1059
+A-1341,Office app spawned a shell,Medium,2026-11-23 13:25,2026-11-23 14:42,false_positive,MAC-FIN-03,tobi,T1059
+A-1342,Okta password spray from single IP,High,2026-11-05 15:11,2026-11-05 16:51,true_positive,SRV-APP-02,tobi,T1110
+A-1343,New MFA device added,Low,2026-11-10 13:22,2026-11-10 14:37,false_positive,MAC-DEV-07,amara,T1098.005
+A-1344,curl downloaded and executed script,High,2026-11-06 21:16,2026-11-06 23:24,false_positive,MAC-DEV-01,deepak,T1105
+A-1345,Impossible travel sign-in,Medium,2026-11-10 04:23,2026-11-10 05:31,false_positive,MAC-SEC-04,amara,T1078
+A-1346,New MFA device added,Low,2026-11-10 06:12,2026-11-10 07:40,false_positive,MAC-DEV-01,lena,T1098.005
+A-1347,Credential file read,Medium,2026-11-18 17:48,2026-11-18 18:57,true_positive,MAC-DEV-07,marco,T1552
+A-1348,Credential file read,Medium,2026-11-11 16:57,2026-11-11 17:59,true_positive,SRV-WEB-03,tobi,T1552
+A-1349,New MFA device added,Low,2026-11-17 18:17,2026-11-17 19:45,benign_expected,MAC-SEC-04,deepak,T1098.005
+A-1350,Impossible travel sign-in,Medium,2026-11-21 15:38,2026-11-21 18:21,false_positive,SRV-APP-02,amara,T1078
+A-1351,Credential file read,Medium,2026-11-28 18:46,2026-11-28 20:19,true_positive,MAC-DEV-07,deepak,T1552
+A-1352,Impossible travel sign-in,Medium,2026-11-13 05:44,2026-11-13 07:44,benign_expected,MAC-ENG-11,lena,T1078
+A-1353,Okta password spray from single IP,High,2026-11-29 16:56,2026-11-29 18:42,true_positive,SRV-APP-02,deepak,T1110
+A-1354,New IAM user created,Medium,2026-11-23 10:46,2026-11-23 12:00,true_positive,SRV-WEB-03,kayla,T1136
+A-1355,Impossible travel sign-in,Medium,2026-11-15 23:16,2026-11-16 01:15,false_positive,SRV-APP-02,amara,T1078
+A-1356,curl downloaded and executed script,High,2026-11-22 13:53,2026-11-22 15:59,false_positive,MAC-ENG-11,deepak,T1105
+A-1357,New MFA device added,Low,2026-11-28 11:02,2026-11-28 12:25,false_positive,SRV-DB-01,amara,T1098.005
+A-1358,Office app spawned a shell,Medium,2026-11-16 05:52,2026-11-16 07:15,true_positive,SRV-DB-01,kayla,T1059
+A-1359,New IAM user created,Medium,2026-11-12 21:44,2026-11-12 23:19,true_positive,MAC-DEV-07,deepak,T1136
+A-1360,Office app spawned a shell,Medium,2026-11-19 00:36,2026-11-19 02:34,false_positive,MAC-DEV-07,tobi,T1059
+A-1361,New IAM user created,Medium,2026-11-27 16:46,2026-11-27 17:50,false_positive,SRV-WEB-03,kayla,T1136
+A-1362,Impossible travel sign-in,Medium,2026-11-15 09:08,2026-11-15 10:28,false_positive,SRV-APP-02,tobi,T1078
+A-1363,Credential file read,Medium,2026-11-07 19:05,2026-11-07 20:29,benign_expected,MAC-FIN-03,marco,T1552
+A-1364,New MFA device added,Low,2026-11-01 12:48,2026-11-01 14:36,false_positive,MAC-FIN-03,amara,T1098.005
+A-1365,New IAM user created,Medium,2026-11-30 10:21,2026-11-30 11:36,false_positive,MAC-DEV-01,kayla,T1136
+A-1366,Office app spawned a shell,Medium,2026-11-12 10:12,2026-11-12 11:20,true_positive,SRV-WEB-03,deepak,T1059
+A-1367,Credential file read,Medium,2026-11-24 17:33,2026-11-24 19:19,true_positive,MAC-ENG-11,amara,T1552
+A-1368,curl downloaded and executed script,High,2026-11-10 02:21,2026-11-10 03:38,false_positive,MAC-ENG-11,kayla,T1105
+A-1369,Suspicious PowerShell encoded command,Low,2026-11-25 23:06,2026-11-26 01:21,false_positive,SRV-WEB-03,amara,T1059
+A-1370,curl downloaded and executed script,High,2026-11-18 13:23,2026-11-18 14:00,false_positive,MAC-FIN-03,kayla,T1105
+A-1371,Office app spawned a shell,Medium,2026-11-15 21:26,2026-11-15 22:42,benign_expected,MAC-DEV-07,amara,T1059
+A-1372,curl downloaded and executed script,High,2026-11-30 20:22,2026-11-30 22:14,false_positive,MAC-ENG-11,lena,T1105
+A-1373,Credential file read,Medium,2026-11-08 08:06,2026-11-08 09:26,benign_expected,MAC-FIN-03,deepak,T1552
+A-1374,Impossible travel sign-in,Medium,2026-11-12 18:28,2026-11-12 19:50,false_positive,SRV-APP-02,lena,T1078
+A-1375,New IAM user created,Medium,2026-11-05 02:15,2026-11-05 03:34,true_positive,MAC-SEC-04,lena,T1136
+A-1376,Suspicious PowerShell encoded command,Low,2026-11-25 03:36,2026-11-25 05:25,true_positive,MAC-DEV-01,kayla,T1059
+A-1377,curl downloaded and executed script,High,2026-11-13 17:11,2026-11-13 18:49,false_positive,MAC-DEV-07,marco,T1105
+A-1378,New MFA device added,Low,2026-11-04 09:29,2026-11-04 10:48,false_positive,MAC-FIN-03,tobi,T1098.005
+A-1379,Impossible travel sign-in,Medium,2026-11-25 04:05,2026-11-25 05:37,false_positive,MAC-DEV-07,amara,T1078
+A-1380,curl downloaded and executed script,High,2026-11-11 14:51,2026-11-11 17:19,false_positive,MAC-ENG-11,amara,T1105
+A-1381,Impossible travel sign-in,Medium,2026-11-18 17:27,2026-11-18 18:47,false_positive,MAC-SEC-04,deepak,T1078
+A-1382,New IAM user created,Medium,2026-11-28 09:18,2026-11-28 10:36,true_positive,SRV-APP-02,deepak,T1136
+A-1383,Credential file read,Medium,2026-11-11 08:13,2026-11-11 09:57,false_positive,MAC-ENG-11,kayla,T1552
+A-1384,curl downloaded and executed script,High,2026-11-20 04:36,2026-11-20 06:53,false_positive,SRV-DB-01,amara,T1105
+A-1385,Suspicious PowerShell encoded command,Low,2026-11-02 19:06,2026-11-02 20:26,true_positive,MAC-ENG-11,marco,T1059
+A-1386,Impossible travel sign-in,Medium,2026-11-09 08:15,2026-11-09 09:30,false_positive,SRV-APP-02,kayla,T1078
+A-1387,New MFA device added,Low,2026-11-13 18:31,2026-11-13 20:35,false_positive,MAC-DEV-07,tobi,T1098.005
+A-1388,Credential file read,Medium,2026-11-07 12:49,2026-11-07 14:08,true_positive,MAC-FIN-03,deepak,T1552
+A-1389,Impossible travel sign-in,Medium,2026-11-10 00:57,2026-11-10 02:45,false_positive,MAC-DEV-01,amara,T1078
+A-1390,Office app spawned a shell,Medium,2026-11-01 06:55,2026-11-01 08:32,false_positive,SRV-APP-02,kayla,T1059
+A-1391,Credential file read,Medium,2026-11-01 12:33,2026-11-01 14:46,true_positive,SRV-DB-01,marco,T1552
+A-1392,Office app spawned a shell,Medium,2026-11-11 14:22,2026-11-11 15:03,benign_expected,MAC-DEV-07,tobi,T1059
+A-1393,Impossible travel sign-in,Medium,2026-11-08 09:48,2026-11-08 11:15,true_positive,SRV-WEB-03,tobi,T1078
+A-1394,Credential file read,Medium,2026-11-05 01:14,2026-11-05 02:40,benign_expected,MAC-DEV-07,marco,T1552
+A-1395,New MFA device added,Low,2026-11-18 22:45,2026-11-19 00:47,benign_expected,MAC-DEV-07,marco,T1098.005
+A-1396,Office app spawned a shell,Medium,2026-11-11 12:26,2026-11-11 14:05,true_positive,MAC-DEV-07,amara,T1059
+A-1397,Office app spawned a shell,Medium,2026-11-17 13:51,2026-11-17 15:30,true_positive,MAC-DEV-01,kayla,T1059
+A-1398,Credential file read,Medium,2026-11-25 07:23,2026-11-25 08:56,true_positive,MAC-FIN-03,lena,T1552
+A-1399,curl downloaded and executed script,High,2026-11-10 14:30,2026-11-10 16:01,false_positive,MAC-ENG-11,tobi,T1105
